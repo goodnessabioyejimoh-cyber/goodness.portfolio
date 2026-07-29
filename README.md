@@ -1,5 +1,3 @@
-# goodness.portfolio
-A fashion website
 <!DOCTYPE html>
 <html lang="en">
 <head>

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Elegance Boutique | Home</title>
+    <title>Elegance Boutique</title>
     <link rel="stylesheet" href="fashion.css">
 </head>
 <body>
